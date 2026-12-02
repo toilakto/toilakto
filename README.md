@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./assets/hero.svg" alt="Cyberpunk hero banner" width="100%"/>
+  <img src="./assets/hero.svg" alt="Anime hero banner" width="100%"/>
 </p>
 
 <h1 align="center">
-  <span style="font-family:'Segoe UI',Arial,sans-serif;font-size:3.4em;background:linear-gradient(90deg,#e07a5f,#c45a2e 55%,#e8a55c);-webkit-background-clip:text;background-clip:text;color:transparent;">Sabit Al Mahi</span>
+  <span style="font-family:'Segoe UI',Arial,sans-serif;font-size:3.4em;background:linear-gradient(90deg,#fff3ea,#f4887a 45%,#f0a868);-webkit-background-clip:text;background-clip:text;color:transparent;">Sabit Al Mahi</span>
 </h1>
 
 <p align="center">
@@ -37,9 +37,9 @@
 <br>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/built_with-SVG_animation-00f0ff?style=for-the-badge&labelColor=05060f" alt="Built with SVG animation"/>
-  <img src="https://img.shields.io/badge/status-live-a855f7?style=for-the-badge&labelColor=05060f" alt="Status"/>
-  <img src="https://img.shields.io/badge/no_dependencies-pure_SVG-ec4899?style=for-the-badge&labelColor=05060f" alt="No dependencies"/>
+  <img src="https://img.shields.io/badge/built_with-SVG_animation-f4887a?style=for-the-badge&labelColor=b34a3d" alt="Built with SVG animation"/>
+  <img src="https://img.shields.io/badge/status-live-f0a868?style=for-the-badge&labelColor=b34a3d" alt="Status"/>
+  <img src="https://img.shields.io/badge/no_dependencies-pure_SVG-f4887a?style=for-the-badge&labelColor=b34a3d" alt="No dependencies"/>
 </p>
 
 <br>
@@ -54,9 +54,9 @@ zero JavaScript and zero external assets):
 
 | Section | What it does |
 |---|---|
-| 🌆 **Hero banner** | Animated neon skyline skyline silhouette, drifting starfield, dual-tone diagonal light beams, an endless looping scanline sweep, and a slowly breathing holographic glow behind the frame |
+| 🌆 **Hero banner** | Animated luminous dusk sky with a glowing sun, drifting sakura petals + twinkling sparkles, soft anime skyline and hills silhouette, and a warm glow behind the name |
 | ⌨️ **Role rotator** | A terminal that *types* roles (engineer → developer → problem solver → …) with a terminal-style clip reveal and a blinking cursor |
-| 🌊 **Footer** | Three layered neon waves continuously rolling across the bottom, with a gradient title above |
+| 🌊 **Footer** | Three layered warm waves continuously rolling across the bottom, with a gradient title above |
 
 **The art is generated, not downloaded.** Run `python3 build.py` to regenerate
 every SVG from scratch — edit the names/roles in the constants at the top of
