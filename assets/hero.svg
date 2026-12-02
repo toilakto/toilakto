@@ -169,13 +169,6 @@
 <path d="M0 400 Q300 330 600 372 T1200 360 L1200 460 L0 460 Z" fill="#b34a3d" opacity=".85"/>
 <path d="M0 430 Q300 380 600 410 T1200 400 L1200 460 L0 460 Z" fill="#8a3528" opacity=".9"/>
 <circle cx="600" cy="210" r="150" fill="#fff3ea" opacity=".4" filter="url(#bigBlur)"><animate attributeName="r" values="140;165;140" dur="4.5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".3;.5;.3" dur="4.5s" repeatCount="indefinite"/></circle>
-<text x="95" y="150" font-family="monospace" font-size="20" fill="#fff3ea" opacity=".18">&lt;/&gt;<animateTransform attributeName="transform" type="translate" values="0 0;0 -16;0 0" dur="7s" repeatCount="indefinite"/></text>
-<text x="1075" y="140" font-family="monospace" font-size="20" fill="#fff3ea" opacity=".18">{ }<animateTransform attributeName="transform" type="translate" values="0 0;0 -16;0 0" dur="8s" repeatCount="indefinite"/></text>
-<text x="115" y="340" font-family="monospace" font-size="20" fill="#fff3ea" opacity=".18">=&gt;<animateTransform attributeName="transform" type="translate" values="0 0;0 -16;0 0" dur="9s" repeatCount="indefinite"/></text>
-<text x="1045" y="330" font-family="monospace" font-size="20" fill="#fff3ea" opacity=".18">const<animateTransform attributeName="transform" type="translate" values="0 0;0 -16;0 0" dur="10s" repeatCount="indefinite"/></text>
-<text x="175" y="415" font-family="monospace" font-size="20" fill="#fff3ea" opacity=".18">git push<animateTransform attributeName="transform" type="translate" values="0 0;0 -16;0 0" dur="9s" repeatCount="indefinite"/></text>
-<text x="975" y="415" font-family="monospace" font-size="20" fill="#fff3ea" opacity=".18">async<animateTransform attributeName="transform" type="translate" values="0 0;0 -16;0 0" dur="8s" repeatCount="indefinite"/></text>
-<text x="48" y="94" font-family="monospace" font-size="18" stroke="#8a3528" stroke-width="2.4" paint-order="stroke"><tspan fill="#f7d9b8">sabit@almahi</tspan><tspan fill="#8a3528">:~$ </tspan><tspan fill="#fff3ea">./hello_world.sh --amazement</tspan></text>
 <text x="600" y="244" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="94" font-weight="800" letter-spacing="14" stroke="#8a3528" stroke-width="3.2" paint-order="stroke" fill="url(#nameGrad)" filter="url(#softGlow)">Sabit Al Mahi<animateTransform attributeName="transform" type="translate" values="0 0;0 -7;0 0" dur="4.5s" repeatCount="indefinite"/></text>
 <text x="600" y="298" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="10" stroke="#8a3528" stroke-width="1.4" paint-order="stroke" fill="url(#subGrad)">APP BUILDER · CREATIVE PRO<animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="3.8s" repeatCount="indefinite"/></text>
 <line x1="360" y1="320" x2="840" y2="320" stroke="url(#lineGrad)" stroke-width="2" stroke-dasharray="480" stroke-dashoffset="480"><animate attributeName="stroke-dashoffset" from="480" to="0" dur="1.8s" fill="freeze"/></line>
@@ -188,5 +181,5 @@
 <rect x="750.0" y="354" width="300" height="42" rx="21" fill="#8a3528" fill-opacity=".92" stroke="#fff3ea" stroke-opacity=".5"/>
 <path d="M776.0 366 L770.0 376 L775.0 376 L774.0 385 L782.0 373 L777.0 373 Z" fill="#f0a868"/>
 <text x="910" y="379" text-anchor="middle" font-family="monospace" font-size="13" letter-spacing="1" fill="#fff3ea" stroke="#5a2418" stroke-width="1.2" paint-order="stroke">FULL-STACK · CREATIVE CODE</text>
-<text x="600" y="432" text-anchor="middle" font-family="monospace" font-size="11" letter-spacing="3" fill="#fff3ea" opacity=".7">▼  SCROLL TO EXPLORE<animate attributeName="opacity" values=".4;.95;.4" dur="2.4s" repeatCount="indefinite"/></text>
+<g transform="translate(600 424)"><path d="M0 -8 C6 -6 6 5 0 9 C-6 5 -6 -6 0 -8 Z" fill="#fff3ea" opacity=".7"><animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="3s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="rotate" values="0;40;0" dur="3s" repeatCount="indefinite" additive="sum"/></path></g>
 </g></svg>

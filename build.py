@@ -174,22 +174,6 @@ def hero():
       '<animate attributeName="r" values="140;165;140" dur="4.5s" '
       'repeatCount="indefinite"/><animate attributeName="opacity" '
       'values=".3;.5;.3" dur="4.5s" repeatCount="indefinite"/></circle>')
-    # floating code glyphs (soft, airy)
-    glyphs = [(95, 150, "&lt;/&gt;", 7), (1075, 140, "{ }", 8),
-              (115, 340, "=&gt;", 9), (1045, 330, "const", 10),
-              (175, 415, "git push", 9), (975, 415, "async", 8)]
-    for x, y, t, dur in glyphs:
-        a(f'<text x="{x}" y="{y}" font-family="monospace" font-size="20" '
-          f'fill="#fff3ea" opacity=".18">{t}'
-          f'<animateTransform attributeName="transform" type="translate" '
-          f'values="0 0;0 -16;0 0" dur="{dur}s" repeatCount="indefinite"/>'
-          f'</text>')
-    # prompt — readable on the bright sky
-    a(f'<text x="48" y="94" font-family="monospace" font-size="18" '
-      f'stroke="#8a3528" stroke-width="2.4" paint-order="stroke">'
-      f'<tspan fill="{GOLD}">{esc(PROMPT_USER)}</tspan>'
-      f'<tspan fill="#8a3528">:~$ </tspan>'
-      f'<tspan fill="{CREAM}">{esc(PROMPT_CMD)}</tspan></text>')
     # main name — dark outline behind bright fill so it never blends,
     # plus a gentle floating motion and pulsing glow
     name_attrs = (f'x="600" y="244" text-anchor="middle" font-family="\'Segoe UI\','
@@ -233,10 +217,14 @@ def hero():
           f'font-size="13" letter-spacing="1" fill="#fff3ea" '
           f'stroke="#5a2418" stroke-width="1.2" paint-order="stroke">'
           f'{esc(label)}</text>')
-    a('<text x="600" y="432" text-anchor="middle" font-family="monospace" '
-      'font-size="11" letter-spacing="3" fill="#fff3ea" opacity=".7">▼  SCROLL TO EXPLORE'
-      '<animate attributeName="opacity" values=".4;.95;.4" dur="2.4s" '
-      'repeatCount="indefinite"/></text>')
+    # clean centered footer petal motif
+    a('<g transform="translate(600 424)">'
+      '<path d="M0 -8 C6 -6 6 5 0 9 C-6 5 -6 -6 0 -8 Z" fill="#fff3ea" opacity=".7">'
+      '<animateTransform attributeName="transform" type="translate" '
+      'values="0 0;0 -10;0 0" dur="3s" repeatCount="indefinite"/>'
+      '<animateTransform attributeName="transform" type="rotate" '
+      'values="0;40;0" dur="3s" repeatCount="indefinite" additive="sum"/>'
+      '</path></g>')
     a('</g></svg>')
     return "\n".join(o)
 
