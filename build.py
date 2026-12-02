@@ -119,9 +119,21 @@ def hero():
     a('<g clip-path="url(#frame)">')
     # sky
     a(f'<rect width="{W}" height="{H}" fill="url(#sky)"/>')
-    # sun glow
-    a('<circle cx="600" cy="210" r="260" fill="url(#sun)"/>')
-    a('<circle cx="600" cy="210" r="120" fill="#fff3ea" opacity=".55" filter="url(#bigBlur)"/>')
+    # sun glow with pulsing halo
+    a('<circle cx="600" cy="210" r="260" fill="url(#sun)">'
+      '<animate attributeName="r" values="245;275;245" dur="5s" '
+      'repeatCount="indefinite"/></circle>')
+    a('<circle cx="600" cy="210" r="120" fill="#fff3ea" opacity=".55" filter="url(#bigBlur)">'
+      '<animate attributeName="r" values="110;132;110" dur="5s" '
+      'repeatCount="indefinite"/><animate attributeName="opacity" '
+      'values=".5;.7;.5" dur="5s" repeatCount="indefinite"/></circle>')
+    # rotating sun rays
+    a('<g transform="translate(600 210)" opacity=".22">')
+    for ang in range(0, 360, 18):
+        a(f'<line x1="0" y1="-150" x2="0" y2="-300" stroke="#fff3ea" '
+          f'stroke-width="3" stroke-linecap="round" transform="rotate({ang})"/>')
+    a('<animateTransform attributeName="transform" type="rotate" '
+      'from="0" to="360" dur="60s" repeatCount="indefinite"/></g>')
     # soft warm blobs
     a('<g filter="url(#bigBlur)">')
     a('<circle cx="220" cy="120" r="150" fill="url(#glowWarm)" opacity=".5"/>')
@@ -129,21 +141,21 @@ def hero():
     a('<circle cx="620" cy="430" r="190" fill="url(#glowWarm)" opacity=".35"/>')
     a('</g>')
     # sparkle field
-    for _ in range(28):
+    for _ in range(42):
         x, y = rng.randint(30, 1170), rng.randint(40, 300)
-        s = round(rng.uniform(.5, 1.6), 2)
-        dur = round(rng.uniform(2.5, 5), 2)
+        s = round(rng.uniform(.5, 1.8), 2)
+        dur = round(rng.uniform(2, 5), 2)
         dly = round(rng.uniform(0, 4), 2)
-        c = rng.choice(["#fff3ea", "#f7d9b8", "#ffffff"])
+        c = rng.choice(["#fff3ea", "#f7d9b8", "#ffffff", "#ffd9c4"])
         a(sparkle(x, y, s, dur, dly, c))
     # sakura petals
-    for _ in range(26):
+    for _ in range(40):
         x, y = rng.randint(0, 1200), rng.randint(-60, 120)
-        s = round(rng.uniform(.6, 1.3), 2)
+        s = round(rng.uniform(.5, 1.4), 2)
         rot = rng.randint(-40, 40)
-        dur = round(rng.uniform(9, 16), 1)
+        dur = round(rng.uniform(8, 15), 1)
         dly = round(rng.uniform(0, 14), 1)
-        c = rng.choice(["#f8b3a4", "#f4887a", "#fff0e8", "#f0a868"])
+        c = rng.choice(["#f8b3a4", "#f4887a", "#fff0e8", "#f0a868", "#ffd9c4"])
         a(petal(x, y, s, rot, dur, dly, c))
     # distant skyline silhouette (soft anime city)
     a('<g opacity=".5" fill="#b34a3d">')
@@ -157,8 +169,11 @@ def hero():
     # foreground hill
     a('<path d="M0 400 Q300 330 600 372 T1200 360 L1200 460 L0 460 Z" fill="#b34a3d" opacity=".85"/>')
     a('<path d="M0 430 Q300 380 600 410 T1200 400 L1200 460 L0 460 Z" fill="#8a3528" opacity=".9"/>')
-    # glow behind name
-    a('<circle cx="600" cy="200" r="150" fill="#fff3ea" opacity=".35" filter="url(#bigBlur)"/>')
+    # glow behind name — pulsing halo
+    a('<circle cx="600" cy="210" r="150" fill="#fff3ea" opacity=".4" filter="url(#bigBlur)">'
+      '<animate attributeName="r" values="140;165;140" dur="4.5s" '
+      'repeatCount="indefinite"/><animate attributeName="opacity" '
+      'values=".3;.5;.3" dur="4.5s" repeatCount="indefinite"/></circle>')
     # floating code glyphs (soft, airy)
     glyphs = [(95, 150, "&lt;/&gt;", 7), (1075, 140, "{ }", 8),
               (115, 340, "=&gt;", 9), (1045, 330, "const", 10),
@@ -169,21 +184,30 @@ def hero():
           f'<animateTransform attributeName="transform" type="translate" '
           f'values="0 0;0 -16;0 0" dur="{dur}s" repeatCount="indefinite"/>'
           f'</text>')
-    # prompt
-    a(f'<text x="48" y="94" font-family="monospace" font-size="18">'
+    # prompt — readable on the bright sky
+    a(f'<text x="48" y="94" font-family="monospace" font-size="18" '
+      f'stroke="#8a3528" stroke-width="2.4" paint-order="stroke">'
       f'<tspan fill="{GOLD}">{esc(PROMPT_USER)}</tspan>'
-      f'<tspan fill="#b34a3d">:~$ </tspan>'
+      f'<tspan fill="#8a3528">:~$ </tspan>'
       f'<tspan fill="{CREAM}">{esc(PROMPT_CMD)}</tspan></text>')
-    # main name with soft glow
+    # main name — dark outline behind bright fill so it never blends,
+    # plus a gentle floating motion and pulsing glow
     name_attrs = (f'x="600" y="244" text-anchor="middle" font-family="\'Segoe UI\','
                   f'Arial,sans-serif" font-size="94" font-weight="800" '
-                  f'letter-spacing="14"')
+                  f'letter-spacing="14" stroke="#8a3528" stroke-width="3.2" '
+                  f'paint-order="stroke"')
     a(f'<text {name_attrs} fill="url(#nameGrad)" filter="url(#softGlow)">'
-      f'{esc(NAME)}</text>')
-    # subtitle
+      f'{esc(NAME)}'
+      f'<animateTransform attributeName="transform" type="translate" '
+      f'values="0 0;0 -7;0 0" dur="4.5s" repeatCount="indefinite"/>'
+      f'</text>')
+    # subtitle — dark outline for contrast, gentle float
     a(f'<text x="600" y="298" text-anchor="middle" font-family="\'Segoe UI\','
-      f'Arial,sans-serif" font-size="22" font-weight="600" letter-spacing="10" '
-      f'fill="url(#subGrad)">{esc(SUBTITLE)}</text>')
+      f'Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="10" '
+      f'stroke="#8a3528" stroke-width="1.4" paint-order="stroke" '
+      f'fill="url(#subGrad)">{esc(SUBTITLE)}'
+      f'<animateTransform attributeName="transform" type="translate" '
+      f'values="0 0;0 -4;0 0" dur="3.8s" repeatCount="indefinite"/></text>')
     a('<line x1="360" y1="320" x2="840" y2="320" stroke="url(#lineGrad)" '
       'stroke-width="2" stroke-dasharray="480" stroke-dashoffset="480">'
       '<animate attributeName="stroke-dashoffset" from="480" to="0" dur="1.8s" '
@@ -193,7 +217,7 @@ def hero():
     for (kind, label), (cx, w) in zip(CHIPS, chip_specs):
         x = cx - w / 2
         a(f'<rect x="{x}" y="354" width="{w}" height="42" rx="21" '
-          f'fill="#fff3ea" fill-opacity=".22" stroke="#fff3ea" stroke-opacity=".55"/>')
+          f'fill="#8a3528" fill-opacity=".92" stroke="#fff3ea" stroke-opacity=".5"/>')
         ix = x + 26
         if kind == "dot":
             a(f'<circle cx="{ix}" cy="375" r="5" fill="{AMBER}">'
@@ -206,7 +230,9 @@ def hero():
             a(f'<path d="M{ix} 366 L{ix - 6} 376 L{ix - 1} 376 L{ix - 2} 385 '
               f'L{ix + 6} 373 L{ix + 1} 373 Z" fill="{AMBER}"/>')
         a(f'<text x="{cx + 10}" y="379" text-anchor="middle" font-family="monospace" '
-          f'font-size="13" letter-spacing="1" fill="#fff3ea">{esc(label)}</text>')
+          f'font-size="13" letter-spacing="1" fill="#fff3ea" '
+          f'stroke="#5a2418" stroke-width="1.2" paint-order="stroke">'
+          f'{esc(label)}</text>')
     a('<text x="600" y="432" text-anchor="middle" font-family="monospace" '
       'font-size="11" letter-spacing="3" fill="#fff3ea" opacity=".7">▼  SCROLL TO EXPLORE'
       '<animate attributeName="opacity" values=".4;.95;.4" dur="2.4s" '
@@ -270,7 +296,8 @@ def typing():
         x = 500 - w / 2 + 14
         vis = f"0;{start / total:.5f};{end / total:.5f}"
         a(f'<text x="{x:.1f}" y="50" font-family="monospace" font-size="{FONT}" '
-          f'fill="url(#typeGrad)" filter="url(#tGlow)" clip-path="url(#typer)" '
+          f'fill="url(#typeGrad)" stroke="#8a3528" stroke-width="2.2" '
+          f'paint-order="stroke" filter="url(#tGlow)" clip-path="url(#typer)" '
           f'opacity="0">{esc(role)}'
           f'<animate attributeName="opacity" values="0;1;0" keyTimes="{vis}" '
           f'calcMode="discrete" dur="{total:.3f}s" repeatCount="indefinite"/></text>')
