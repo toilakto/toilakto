@@ -20,7 +20,7 @@ CELL = 11.5          # snake vertical cell height
 GAP = 2              # spacing between day segments
 MAX_VAL = None       # filled after fetching
 
-NEON = ["#00f0ff", "#38bdf8", "#818cf8", "#a855f7", "#ec4899", "#f97316"]
+NEON = ["#b58a5a", "#d97a3e", "#e07a5f", "#e8a55c", "#e8b86a", "#f2c4a8"]
 
 
 def fetch():
@@ -66,7 +66,7 @@ def fetch():
 
 def color_for(v, mx):
     if v == 0:
-        return "#10131f"
+        return "#241510"
     t = (v / mx) ** 0.6 if mx else 0
     idx = min(int(t * (len(NEON) - 1)), len(NEON) - 2)
     t2 = (t * (len(NEON) - 1)) - idx
@@ -109,11 +109,11 @@ def build_svg(vals):
         f'<defs><filter id="glow" x="-30%" y="-30%" width="160%" height="160%">'
         f'<feGaussianBlur stdDeviation="2.4" result="b"/>'
         f'<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>'
-        f'<rect width="100%" height="100%" fill="#05060f"/>'
+        f'<rect width="100%" height="100%" fill="#1a100c"/>'
         f'<text x="20" y="24" font-family="\'Segoe UI\',Arial,sans-serif" font-size="14" '
-        f'font-weight="700" fill="#e2e8f0">{USER}</text>'
+        f'font-weight="700" fill="#f5ebe0">{USER}</text>'
         f'<text x="{width - 20:.0f}" y="24" text-anchor="end" font-family="monospace" '
-        f'font-size="12" fill="#94a3b8">{total} contributions in {n} days</text>'
+        f'font-size="12" fill="#a89080">{total} contributions in {n} days</text>'
         + "".join(bars) + "</svg>"
     )
 
@@ -125,7 +125,7 @@ def main():
     vals = fetch()
     svg = build_svg(vals)
     html = ("<!DOCTYPE html><html><head><meta charset='utf-8'>"
-            "<style>body{margin:0;background:#05060f}svg{display:block}"
+            "<style>body{margin:0;background:#1a100c}svg{display:block}"
             "max-width:100%;height:auto}</style></head><body>"
             + svg + "</body></html>")
     with open("contrib.html", "w", encoding="utf-8") as f:
