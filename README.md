@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">
-  <span style="font-family:'Segoe UI',Arial,sans-serif;font-size:3.4em;background:linear-gradient(90deg,#00f0ff,#a855f7 55%,#ec4899);-webkit-background-clip:text;background-clip:text;color:transparent;">TOILAKTO</span>
+  <span style="font-family:'Segoe UI',Arial,sans-serif;font-size:3.4em;background:linear-gradient(90deg,#e07a5f,#c45a2e 55%,#e8a55c);-webkit-background-clip:text;background-clip:text;color:transparent;">Sabit Al Mahi</span>
 </h1>
 
 <p align="center">
@@ -70,5 +70,5 @@ that runs daily and rewrites `contrib.html`, which README embeds via an iframe.
 <br>
 
 <p align="center">
-  <sub>© 2026 toilakto — built with pure SVG, zero dependencies.</sub>
+  <sub>© 2026 Sabit Al Mahi — built with pure SVG, zero dependencies.</sub>
 </p>

@@ -1,19 +1,19 @@
 <svg width="1200" height="160" viewBox="0 0 1200 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Footer">
 <defs>
   <linearGradient id="w1" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#00f0ff"/><stop offset="1" stop-color="#a855f7"/>
+    <stop offset="0" stop-color="#e07a5f"/><stop offset="1" stop-color="#c45a2e"/>
   </linearGradient>
   <linearGradient id="w2" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#a855f7"/><stop offset="1" stop-color="#ec4899"/>
+    <stop offset="0" stop-color="#c45a2e"/><stop offset="1" stop-color="#e8a55c"/>
   </linearGradient>
-  <radialGradient id="fGlow"><stop offset="0" stop-color="#a855f7" stop-opacity=".25"/>
-    <stop offset="1" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
+  <radialGradient id="fGlow"><stop offset="0" stop-color="#c45a2e" stop-opacity=".25"/>
+    <stop offset="1" stop-color="#c45a2e" stop-opacity="0"/></radialGradient>
 </defs>
-<rect width="1200" height="160" fill="#05060f"/>
+<rect width="1200" height="160" fill="#1a100c"/>
 <ellipse cx="600" cy="0" rx="520" ry="120" fill="url(#fGlow)"/>
 <path d="M0 80 Q150.0 54 300.0 80 T600.0 80 T900.0 80 T1200.0 80 T1500.0 80 T1800.0 80 T2100.0 80 T2400.0 80 L2400 160 L0 160 Z" fill="url(#w1)" opacity="0.28"><animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="16s" repeatCount="indefinite"/></path>
 <path d="M0 98 Q150.0 76 300.0 98 T600.0 98 T900.0 98 T1200.0 98 T1500.0 98 T1800.0 98 T2100.0 98 T2400.0 98 L2400 160 L0 160 Z" fill="url(#w2)" opacity="0.38"><animateTransform attributeName="transform" type="translate" from="-600 0" to="0 0" dur="11s" repeatCount="indefinite"/></path>
 <path d="M0 120 Q150.0 104 300.0 120 T600.0 120 T900.0 120 T1200.0 120 T1500.0 120 T1800.0 120 T2100.0 120 T2400.0 120 L2400 160 L0 160 Z" fill="url(#w1)" opacity="0.5"><animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="8s" repeatCount="indefinite"/></path>
-<text x="600" y="46" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="6" fill="#e2e8f0">THANKS FOR STOPPING BY</text>
-<text x="600" y="148" text-anchor="middle" font-family="monospace" font-size="13" fill="#94a3b8">© 2026 toilakto  •  designed &amp; built with curiosity</text>
+<text x="600" y="46" text-anchor="middle" font-family="'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="6" fill="#f5ebe0">THANKS FOR STOPPING BY</text>
+<text x="600" y="148" text-anchor="middle" font-family="monospace" font-size="13" fill="#a89080">© 2026 Sabit Al Mahi  •  designed &amp; built with curiosity</text>
 </svg>
