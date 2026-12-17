@@ -32,7 +32,7 @@ I'm Sabit, an app builder based in Khulna, Bangladesh. I learn by making—exper
 
 ### Built with code
 
-The profile artwork is generated in Python and delivered as lightweight SVG. The portrait moves with a slow camera drift and light pass; the focus ticker cross-fades between interests. [Explore the generator](./build.py).
+The profile artwork is generated in Python and delivered as lightweight SVG. The anime portrait has a gentle camera drift, a visible blink, and a light pass; sakura petals drift through the frame, while the focus ticker cross-fades between interests. [Explore the generator](./build.py).
 
 <details>
   <summary><strong>Regenerate the artwork</strong></summary>
