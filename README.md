@@ -1,15 +1,15 @@
 <p align="center">
-  <img src="./assets/hero.svg" alt="Sabit Al Mahi — App Developer and Creative Builder" width="100%" />
+  <img src="./assets/hero.svg" alt="Sabit Al Mahi — app builder and visual storyteller" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/typing.svg" alt="Animated focus areas" width="88%" />
+  <img src="./assets/typing.svg" alt="Rotating focus areas" width="88%" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/toilakto?tab=repositories">Projects</a>
+  <a href="https://github.com/toilakto?tab=repositories">Browse my work</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/toilakto">GitHub</a>
+  <a href="https://github.com/toilakto">GitHub profile</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/toilakto/toilakto/graphs/contributions">Contribution activity</a>
 </p>
@@ -18,24 +18,26 @@
 
 ## About
 
-I'm Sabit, an app developer and creative builder with an interest in visual storytelling. I enjoy taking ideas from an early sketch to a polished experience—whether that's solving a problem, building an app, or shaping a photo or video.
+I'm Sabit, an app builder based in Khulna, Bangladesh. I learn by making—experimenting with app ideas, creative code, and photo or video editing, then refining the details until an idea feels clear and useful.
 
-### Focus
+### What I enjoy
 
 <table align="center">
   <tr>
-    <td width="33%"><strong>APPLICATION DEVELOPMENT</strong><br /><sub>Useful apps and considered digital experiences.</sub></td>
-    <td width="33%"><strong>CREATIVE WORK</strong><br /><sub>Exploring ideas through code and design.</sub></td>
-    <td width="33%"><strong>VISUAL STORYTELLING</strong><br /><sub>Photo and video editing with an eye for detail.</sub></td>
+    <td width="33%"><strong>APP BUILDING</strong><br /><sub>Trying ideas and shaping them into useful experiences.</sub></td>
+    <td width="33%"><strong>CREATIVE CODE</strong><br /><sub>Using code as a space to experiment and make.</sub></td>
+    <td width="33%"><strong>VISUAL STORIES</strong><br /><sub>Photo and video editing with an eye for detail.</sub></td>
   </tr>
 </table>
 
+### Built with code
+
+The profile artwork is generated in Python and delivered as lightweight SVG. The portrait moves with a slow camera drift and light pass; the focus ticker cross-fades between interests. [Explore the generator](./build.py).
+
 <details>
-  <summary><strong>About this profile</strong></summary>
+  <summary><strong>Regenerate the artwork</strong></summary>
 
-The banner uses the uploaded portrait with subtle, code-generated camera movement and a passing light sweep. Python builds the hero, role ticker, and footer as self-contained SVGs; the motion uses native SVG animation, with no JavaScript or animation libraries.
-
-To change the name, roles, or colors, edit the configuration in `build.py`. Replace `assets/anime-avatar.jpg` to use another portrait, then run:
+Edit the configuration at the top of `build.py`. Replace `assets/anime-avatar.jpg` to use a different portrait, then run:
 
 ```bash
 python3 build.py
