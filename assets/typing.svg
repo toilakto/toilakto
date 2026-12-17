@@ -1,33 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="84"
-  viewBox="0 0 1000 84" role="img" aria-label="Rotating focus areas: App Builder, Creative Builder, Photo &amp; Video Editor, Problem Solver, Lifelong Learner">
-  <rect x="20" y="12" width="960" height="60" rx="12" fill="#111f24"
-    stroke="#34515a" stroke-width="1"/>
-  <text x="48" y="49" font-family="'Segoe UI',Arial,sans-serif" font-size="10.5"
-    font-weight="700" letter-spacing="1.45" fill="#c2afb4">CURRENTLY EXPLORING</text>
-  <path d="M238 31V53" stroke="#f18a86" stroke-width="2" stroke-linecap="round"/>
-  <text x="274" y="51" font-family="'Segoe UI',Arial,sans-serif" font-size="20"
-    font-weight="500" fill="#fff1eb" opacity="1">App Builder
-    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0.00000;0.18273;0.20000;0.98273;1.00000"
-      calcMode="linear" dur="22.000s" repeatCount="indefinite"/>
-  </text>
-  <text x="274" y="51" font-family="'Segoe UI',Arial,sans-serif" font-size="20"
-    font-weight="500" fill="#fff1eb" opacity="0">Creative Builder
-    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.00000;0.20000;0.21727;0.38273;0.40000;1.00000"
-      calcMode="linear" dur="22.000s" repeatCount="indefinite"/>
-  </text>
-  <text x="274" y="51" font-family="'Segoe UI',Arial,sans-serif" font-size="20"
-    font-weight="500" fill="#fff1eb" opacity="0">Photo &amp; Video Editor
-    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.00000;0.40000;0.41727;0.58273;0.60000;1.00000"
-      calcMode="linear" dur="22.000s" repeatCount="indefinite"/>
-  </text>
-  <text x="274" y="51" font-family="'Segoe UI',Arial,sans-serif" font-size="20"
-    font-weight="500" fill="#fff1eb" opacity="0">Problem Solver
-    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.00000;0.60000;0.61727;0.78273;0.80000;1.00000"
-      calcMode="linear" dur="22.000s" repeatCount="indefinite"/>
-  </text>
-  <text x="274" y="51" font-family="'Segoe UI',Arial,sans-serif" font-size="20"
-    font-weight="500" fill="#fff1eb" opacity="0">Lifelong Learner
-    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.00000;0.80000;0.81727;0.98273;1.00000"
-      calcMode="linear" dur="22.000s" repeatCount="indefinite"/>
-  </text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="106"
+  viewBox="0 0 1000 106" role="img" aria-label="Focus areas: app ideas, creative code, and photo or video stories.">
+  <defs>
+    <filter id="stripShadow" x="-10%" y="-30%" width="120%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#35345d" flood-opacity=".07"/>
+    </filter>
+  </defs>
+  <rect x="20" y="12" width="960" height="82" rx="18" fill="#ffffff"
+    stroke="#e8e9f1" filter="url(#stripShadow)"/>
+  <text x="48" y="45" font-family="'Segoe UI',Arial,sans-serif" font-size="9"
+    font-weight="750" letter-spacing="1.1" fill="#85899d">HOW I LIKE TO WORK</text>
+  <text x="48" y="68" font-family="'Segoe UI',Arial,sans-serif" font-size="15"
+    font-weight="700" fill="#171a32">Make → refine</text>
+  <path d="M250 29V77" stroke="#e5e7f0"/>
+  <circle cx="296" cy="52" r="14" fill="#6f5cff" fill-opacity=".12"/>
+  <circle cx="296" cy="52" r="5" fill="#6f5cff"/>
+  <text x="321" y="47" font-family="'Segoe UI',Arial,sans-serif" font-size="8.5"
+    font-weight="750" letter-spacing=".9" fill="#85899d">BUILD</text>
+  <text x="321" y="66" font-family="'Segoe UI',Arial,sans-serif" font-size="12.5"
+    font-weight="650" fill="#343850">App ideas</text>
+  <circle cx="519" cy="52" r="14" fill="#18a88c" fill-opacity=".12"/>
+  <circle cx="519" cy="52" r="5" fill="#18a88c"/>
+  <text x="544" y="47" font-family="'Segoe UI',Arial,sans-serif" font-size="8.5"
+    font-weight="750" letter-spacing=".9" fill="#85899d">EXPERIMENT</text>
+  <text x="544" y="66" font-family="'Segoe UI',Arial,sans-serif" font-size="12.5"
+    font-weight="650" fill="#343850">Creative code</text>
+  <circle cx="742" cy="52" r="14" fill="#f08b72" fill-opacity=".12"/>
+  <circle cx="742" cy="52" r="5" fill="#f08b72"/>
+  <text x="767" y="47" font-family="'Segoe UI',Arial,sans-serif" font-size="8.5"
+    font-weight="750" letter-spacing=".9" fill="#85899d">TELL STORIES</text>
+  <text x="767" y="66" font-family="'Segoe UI',Arial,sans-serif" font-size="12.5"
+    font-weight="650" fill="#343850">Photo / video</text>
 </svg>

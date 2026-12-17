@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="./assets/hero.svg" alt="Sabit Al Mahi — app builder and visual storyteller" width="100%" />
+  <img src="./assets/hero.svg" alt="Sabit Al Mahi — app builder and creative maker, with an illustrative product interface" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/typing.svg" alt="Rotating focus areas" width="88%" />
+  <img src="./assets/typing.svg" alt="How I like to work: app building, creative code, and visual stories" width="92%" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/toilakto?tab=repositories">Browse my work</a>
+  <a href="https://github.com/toilakto?tab=repositories">Explore my work ↗</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/toilakto">GitHub profile</a>
   &nbsp;·&nbsp;
@@ -30,14 +30,18 @@ I'm Sabit, an app builder based in Khulna, Bangladesh. I learn by making—exper
   </tr>
 </table>
 
+### How I like to work
+
+**Make → Test → Refine.** I like starting with a clear idea, trying it in a small way, and improving the details as I go.
+
 ### Built with code
 
-The profile artwork is generated in Python and delivered as lightweight SVG. The anime portrait has a gentle camera drift, a visible blink, and a light pass; sakura petals drift through the frame, while the focus ticker cross-fades between interests. [Explore the generator](./build.py).
+The profile graphics are generated with Python and lightweight SVG. The interface shown in the header is an illustrative concept, not a shipped project. [Explore the generator](./build.py).
 
 <details>
-  <summary><strong>Regenerate the artwork</strong></summary>
+  <summary><strong>Regenerate the profile graphics</strong></summary>
 
-Edit the configuration at the top of `build.py`. Replace `assets/anime-avatar.jpg` to use a different portrait, then run:
+Edit the configuration near the top of `build.py`, then run:
 
 ```bash
 python3 build.py
