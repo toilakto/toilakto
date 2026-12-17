@@ -1,32 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="84"
   viewBox="0 0 1000 84" role="img" aria-label="Rotating focus areas: App Builder, Creative Builder, Photo &amp; Video Editor, Problem Solver, Lifelong Learner">
-  <rect x="20" y="12" width="960" height="60" rx="12" fill="#171c1f"
-    stroke="#3a4243" stroke-width="1"/>
+  <rect x="20" y="12" width="960" height="60" rx="12" fill="#111f24"
+    stroke="#34515a" stroke-width="1"/>
   <text x="48" y="49" font-family="'Segoe UI',Arial,sans-serif" font-size="10.5"
-    font-weight="700" letter-spacing="1.45" fill="#aab0ae">CURRENTLY EXPLORING</text>
-  <path d="M238 31V53" stroke="#c89a73" stroke-width="2" stroke-linecap="round"/>
+    font-weight="700" letter-spacing="1.45" fill="#c2afb4">CURRENTLY EXPLORING</text>
+  <path d="M238 31V53" stroke="#f18a86" stroke-width="2" stroke-linecap="round"/>
   <text x="274" y="51" font-family="'Segoe UI',Arial,sans-serif" font-size="20"
-    font-weight="500" fill="#f1eee8" opacity="1">App Builder
+    font-weight="500" fill="#fff1eb" opacity="1">App Builder
     <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0.00000;0.18273;0.20000;0.98273;1.00000"
       calcMode="linear" dur="22.000s" repeatCount="indefinite"/>
   </text>
   <text x="274" y="51" font-family="'Segoe UI',Arial,sans-serif" font-size="20"
-    font-weight="500" fill="#f1eee8" opacity="0">Creative Builder
+    font-weight="500" fill="#fff1eb" opacity="0">Creative Builder
     <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.00000;0.20000;0.21727;0.38273;0.40000;1.00000"
       calcMode="linear" dur="22.000s" repeatCount="indefinite"/>
   </text>
   <text x="274" y="51" font-family="'Segoe UI',Arial,sans-serif" font-size="20"
-    font-weight="500" fill="#f1eee8" opacity="0">Photo &amp; Video Editor
+    font-weight="500" fill="#fff1eb" opacity="0">Photo &amp; Video Editor
     <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.00000;0.40000;0.41727;0.58273;0.60000;1.00000"
       calcMode="linear" dur="22.000s" repeatCount="indefinite"/>
   </text>
   <text x="274" y="51" font-family="'Segoe UI',Arial,sans-serif" font-size="20"
-    font-weight="500" fill="#f1eee8" opacity="0">Problem Solver
+    font-weight="500" fill="#fff1eb" opacity="0">Problem Solver
     <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.00000;0.60000;0.61727;0.78273;0.80000;1.00000"
       calcMode="linear" dur="22.000s" repeatCount="indefinite"/>
   </text>
   <text x="274" y="51" font-family="'Segoe UI',Arial,sans-serif" font-size="20"
-    font-weight="500" fill="#f1eee8" opacity="0">Lifelong Learner
+    font-weight="500" fill="#fff1eb" opacity="0">Lifelong Learner
     <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0.00000;0.80000;0.81727;0.98273;1.00000"
       calcMode="linear" dur="22.000s" repeatCount="indefinite"/>
   </text>
