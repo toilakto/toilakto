@@ -1,74 +1,48 @@
 <p align="center">
-  <img src="./assets/hero.svg" alt="Anime hero banner" width="100%"/>
-</p>
-
-<h1 align="center">
-  <span style="font-family:'Segoe UI',Arial,sans-serif;font-size:3.4em;background:linear-gradient(90deg,#fff3ea,#ffd9b0 50%,#fff3ea);-webkit-background-clip:text;background-clip:text;color:transparent;">Sabit Al Mahi</span>
-</h1>
-
-<p align="center">
-  <img src="./assets/typing.svg" alt="Animated role rotator" width="75%"/>
+  <img src="./assets/hero.svg" alt="Sabit Al Mahi — App Developer and Creative Builder" width="100%" />
 </p>
 
 <p align="center">
-  <em>🧪 Crafting code that's sharp, fast, and built to last — one commit at a time.</em><br>
-  <strong>Open-source · Problem solver · Lifelong learner</strong>
+  <img src="./assets/typing.svg" alt="Animated focus areas" width="88%" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/toilakto/toilakto/graphs/contributions">📊 Contribution snake</a> &nbsp;•&nbsp;
-  <a href="https://github.com/toilakto">👤 GitHub</a> &nbsp;•&nbsp;
-  <a href="https://github.com/toilakto/toilakto/blob/main/build.py">⚙️ How this profile is built</a>
+  <a href="https://github.com/toilakto?tab=repositories">Projects</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/toilakto">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/toilakto/toilakto/graphs/contributions">Contribution activity</a>
 </p>
 
-<hr>
+---
 
-<p align="center">
-  <img src="./assets/footer.svg" alt="Animated footer" width="100%"/>
-</p>
+## About
 
-<!-- contribution snake: rendered by .github/workflows/contrib-graph.yml -->
-<p align="center">
-  <iframe src="./contrib.html" width="100%" max-width="760" height="190"
-    style="border:0;border-radius:10px;overflow:hidden;"
-    title="GitHub contribution snake" loading="lazy"></iframe>
-</p>
+I'm Sabit, an app developer and creative builder with an interest in visual storytelling. I enjoy taking ideas from an early sketch to a polished experience—whether that's solving a problem, building an app, or shaping a photo or video.
 
-<br>
+### Focus
 
-<p align="center">
-  <img src="https://img.shields.io/badge/built_with-SVG_animation-ffd9b0?style=for-the-badge&labelColor=3a120c" alt="Built with SVG animation"/>
-  <img src="https://img.shields.io/badge/status-live-f4887a?style=for-the-badge&labelColor=3a120c" alt="Status"/>
-  <img src="https://img.shields.io/badge/no_dependencies-pure_SVG-f4887a?style=for-the-badge&labelColor=3a120c" alt="No dependencies"/>
-</p>
-
-<br>
+<table align="center">
+  <tr>
+    <td width="33%"><strong>APPLICATION DEVELOPMENT</strong><br /><sub>Useful apps and considered digital experiences.</sub></td>
+    <td width="33%"><strong>CREATIVE WORK</strong><br /><sub>Exploring ideas through code and design.</sub></td>
+    <td width="33%"><strong>VISUAL STORYTELLING</strong><br /><sub>Photo and video editing with an eye for detail.</sub></td>
+  </tr>
+</table>
 
 <details>
-  <summary><b>🛠️ About this profile</b></summary>
+  <summary><strong>About this profile</strong></summary>
 
-This profile README is entirely **hand-built, animation-first** — no third-party
-profile generators, no heavy frameworks. Every visual is a **self-contained,
-custom-generated animated SVG** (SMIL-based, so it animates on any browser with
-zero JavaScript and zero external assets):
+The banner uses the uploaded portrait with subtle, code-generated camera movement and a passing light sweep. Python builds the hero, role ticker, and footer as self-contained SVGs; the motion uses native SVG animation, with no JavaScript or animation libraries.
 
-| Section | What it does |
-|---|---|
-| 🌆 **Hero banner** | Premium anime dusk — layered sunset sky, glowing horizon sun, twinkling stars, 3-layer parallax sakura petals, and layered mountain/hill silhouettes for real depth |
-| ⌨️ **Role rotator** | A terminal that *types* roles (engineer → developer → problem solver → …) with a terminal-style clip reveal and a blinking cursor |
-| 🌊 **Footer** | Three layered warm waves continuously rolling across the bottom, with a gradient title above |
+To change the name, roles, or colors, edit the configuration in `build.py`. Replace `assets/anime-avatar.jpg` to use another portrait, then run:
 
-**The art is generated, not downloaded.** Run `python3 build.py` to regenerate
-every SVG from scratch — edit the names/roles in the constants at the top of
-`build.py` to make it yours.
-
-The contribution graph is injected by a GitHub Action (`.github/workflows/contrib-graph.yml`)
-that runs daily and rewrites `contrib.html`, which README embeds via an iframe.
+```bash
+python3 build.py
+```
 
 </details>
 
-<br>
-
 <p align="center">
-  <sub>© 2026 Sabit Al Mahi — built with pure SVG, zero dependencies.</sub>
+  <img src="./assets/footer.svg" alt="Sabit Al Mahi — Khulna, Bangladesh" width="100%" />
 </p>
